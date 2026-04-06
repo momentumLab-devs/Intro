@@ -19,47 +19,47 @@ export const Footer = () => {
             Pushing the boundaries of mobile and web design. Built with passion and code by 3 developers.
           </p>
           <div className="flex gap-4">
-            <X className="w-5 h-5 text-muted-foreground hover:text-white transition-colors cursor-pointer" />
-            <Code2 className="w-5 h-5 text-muted-foreground hover:text-white transition-colors cursor-pointer" />
-            <Camera className="w-5 h-5 text-muted-foreground hover:text-white transition-colors cursor-pointer" />
+            <a 
+              href="https://github.com/momentumLab-devs" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="text-muted-foreground hover:text-white transition-colors"
+            >
+              <Code2 className="w-5 h-5" />
+            </a>
           </div>
         </div>
 
         <div className="space-y-6">
           <h4 className="text-sm font-bold uppercase tracking-widest text-white">Products</h4>
           <ul className="space-y-4 text-sm text-muted-foreground">
-            <li className="hover:text-primary transition-colors cursor-pointer">Velocity Note</li>
-            <li className="hover:text-primary transition-colors cursor-pointer">Momentum Habit</li>
-            <li className="hover:text-primary transition-colors cursor-pointer">Echo Stream</li>
-            <li className="hover:text-primary transition-colors cursor-pointer">View All Apps</li>
+            <li className="hover:text-primary transition-colors cursor-pointer"><Link href="/store">Calcium3D</Link></li>
+            <li className="hover:text-primary transition-colors cursor-pointer"><Link href="/store">KernelDrive</Link></li>
+            <li className="hover:text-primary transition-colors cursor-pointer"><Link href="/store">FaceLabs</Link></li>
+            <li className="hover:text-primary transition-colors cursor-pointer"><Link href="/store">Anabolic</Link></li>
+            <li className="hover:text-primary transition-colors cursor-pointer"><Link href="/store">View All Apps</Link></li>
           </ul>
         </div>
 
         <div className="space-y-6">
           <h4 className="text-sm font-bold uppercase tracking-widest text-white">Company</h4>
           <ul className="space-y-4 text-sm text-muted-foreground">
-            <li className="hover:text-primary transition-colors cursor-pointer">About Us</li>
-            <li className="hover:text-primary transition-colors cursor-pointer">Our Thesis</li>
-            <li className="hover:text-primary transition-colors cursor-pointer">Dev Log</li>
-            <li className="hover:text-primary transition-colors cursor-pointer">Contact</li>
+            <li className="hover:text-primary transition-colors cursor-pointer"><Link href="/#team">The Team</Link></li>
+            <li className="hover:text-primary transition-colors cursor-pointer"><Link href="/store">App Store</Link></li>
           </ul>
         </div>
 
         <div className="space-y-6">
-          <h4 className="text-sm font-bold uppercase tracking-widest text-white">Newsletter</h4>
+          <h4 className="text-sm font-bold uppercase tracking-widest text-white">Contact</h4>
           <p className="text-sm text-muted-foreground">
-            Get updates on new app launches.
+            Reach out for support or collaboration.
           </p>
-          <div className="flex gap-2">
-            <input
-              type="email"
-              placeholder="Email address"
-              className="bg-secondary/50 border border-white/5 rounded-lg px-4 py-3 text-sm flex-1 outline-none focus:border-primary/50 transition-colors"
-            />
-            <button className="bg-primary text-primary-foreground p-3 rounded-lg hover:momentum-glow transition-all">
-              <Mail className="w-4 h-4" />
-            </button>
-          </div>
+          <a 
+            href="mailto:momentumlabs.devteam@gmail.com" 
+            className="text-sm text-primary hover:underline"
+          >
+            momentumlabs.devteam@gmail.com
+          </a>
         </div>
       </div>
 

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "calcium3d",
+    "name": "Calcium3D",
+    "description": "A high-performance, lightweight 3D game engine designed for modern web and mobile applications with minimal overhead.",
+    "playStoreUrl": "https://github.com/acedmicabhishek/Calcium3D",
+    "category": "Game Dev",
+    "icon": "/apps/calcium3d.png",
+    "isPaid": false
+  },
+  {
+    "id": "kerneldrive",
+    "name": "KernelDrive",
+    "description": "Master control software for Linux systems, providing deep low-level optimization and advanced kernel management utilities.",
+    "playStoreUrl": "https://github.com/acedmicabhishek/KernelDrive",
+    "category": "Systems",
+    "icon": "/apps/kerneldrive.png",
+    "isPaid": false
+  },
+  {
+    "id": "facelabs",
+    "name": "FaceLabs",
+    "description": "A mathematical analysis platform utilizing raw algorithms to determine the four pillars of facial structure: Harmony, Dimorphism, Angularity, and Misc.",
+    "playStoreUrl": "https://github.com/acedmicabhishek/FaceLabsDownload",
+    "category": "Engineering",
+    "icon": "/apps/facelabs.png",
+    "isPaid": false
+  },
+  {
+    "id": "anabolic",
+    "name": "Anabolic",
+    "description": "The ultimate premium tracker for health, nutrition, and physique. Elevate your fitness journey with deep analytical insights.",
+    "playStoreUrl": "https://github.com/acedmicabhishek/Anabolic",
+    "category": "Health",
+    "icon": "/apps/anabolic.png",
+    "isPaid": false
+  },
+  {
+    "id": "asus-armoury",
+    "name": "Asus Armoury Crate",
+    "description": "A native, lightweight implementation of Asus hardware management for Linux. Control fans, RGB, and performance profiles.",
+    "playStoreUrl": "https://github.com/acedmicabhishek/asusArmouryCrateLinux",
+    "category": "System",
+    "icon": "/apps/asus-armoury.png",
+    "isPaid": false
+  },
+  {
+    "id": "logitech-ghub",
+    "name": "Logitech G-Hub",
+    "description": "Specialized Logitech peripheral control for Linux distributions. Manage profiles, DPI, and custom hardware settings.",
+    "playStoreUrl": "https://github.com/acedmicabhishek/logitechGhubLinux",
+    "category": "System",
+    "icon": "/apps/logitech-ghub.png",
+    "isPaid": false
+  }
+]
